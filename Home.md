@@ -15,7 +15,8 @@ _Note: This function disable during the deployment._
 * **Real-Time score board**  
 Still pressing F5 to update the score board? Well, this is going to be the dusk of the nightmare. Thanks to more modern frameworks, real-time update for statistics is no longer a dream.
 * **Online editor**  
-When asking students to use other famous online compilation platform, why not using the one that come with Judge Girl? No more gcc environment setup for newbies, no more online compilation shenanigans, every student's files can edit, store and compile on-the-fly, sharing and discussing with peers is much easier in this manner.
+When asking students to use other famous online compilation platform, why not using the one that come with Judge Girl? No more gcc environment setup for newbies, no more confusing online compilation shenanigans, every student's files can edit, store and compiled with interpreted/raw message on-the-fly, sharing and discussing with peers is much easier in this manner.
+_Note: Message output from compiler/sandbox can be interpreted for beginners, or output the raw result for geeks.
 * **Responsive design**  
 Students nowadays tend to make use of their little handheld devices, by adapting the responsive design, they can do their own code review ANYwhere at ANYtime.
 * **Problem sets database**  
