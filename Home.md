@@ -1,9 +1,9 @@
-# judgegirl-core
+# Judge Girl - Core
 This is the core function of the entire Judge Girl system, to install any module, you MUST install this before hand.
 
 ## Features
 * **Additional features implemented as modules**  
-Simply decide what functions you'd like to have, don't want a sandbox? Then don't install the JudgeGirl-util-sandbox! Tailor to everyone's unique need.
+Simply decide what functions you'd like to have, don't want a sandbox? Then don't install the judgegirl-util-sandbox! Tailor to everyone's unique need.
 * **Login system re-write**  
 Tired of typing the hideous passwords? Afraid of security being compromised by Chrome's non-encrypted password storage? All sorts of social networks can tide into your account. One-click, and you are back in Judge Girl's embrace.  
 _Note: Register interface is planned to be implemented, for foreign members from Coursera the capability to use this system as well._
