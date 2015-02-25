@@ -18,9 +18,11 @@ Still pressing F5 to update the score board? Well, this is going to be the dusk 
 When asking students to use other famous online compilation platform, why not using the one that come with Judge Girl? No more gcc environment setup for newbies, no more online compilation shenanigans, every student's files can edit, store and compile on-the-fly, sharing and discussing with peers is much easier in this manner.
 * **Responsive design**  
 Students nowadays tend to make use of their little handheld devices, by adapting the responsive design, they can do their own code review ANYwhere at ANYtime.
-* **Problem sets database**
+* **Problem sets database**  
 Hosting all your problem sets on other platforms? With the database come with Judge Girl, classifying problems by difficulties and chapters can't be easier. Filtering problems or lock-them-up during midterms and finals is also a piece of cake.
-* **And many more!**
+* **Multilingual**  
+Freshman can now learn the "programming" language itself without struggling with the "display" language first!
+* **And many more!**  
 Original features are still there, but better. 
 
 ## TODO
