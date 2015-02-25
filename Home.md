@@ -42,6 +42,7 @@ Original features are still there, but better.
  - [ ] Highlight  
  - [ ] Personal file storage  
  - [ ] File browser  
+ - [ ] Instructor-side real-time editing
 - [ ] Question database  
  - [ ] Real-time personal score update  
  - [ ] Real-time history statistics   
