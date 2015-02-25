@@ -1,6 +1,9 @@
 # judgegirl-core
 This is the core function of the entire Judge Girl system, to install any module, you MUST install this before hand.
 
+## Features
+TBA
+
 ## Overall framework design choice
 TBA
 
