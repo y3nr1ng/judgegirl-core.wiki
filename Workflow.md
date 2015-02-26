@@ -1,5 +1,8 @@
 The following is the workflow for future development.
 
+## 0. Learning
+Before we can make any decision, we have to obtain the knowledge about some frameworks and javascript. Therefore, we can choose the framework based on the their features. Moreover, that enables us to make their advantage to the extreme.
+
 ## 1. Relationship  
 Determine the dependencies between modules and the possible need for extensions.  
 
